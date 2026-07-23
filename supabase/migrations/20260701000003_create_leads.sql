@@ -1,0 +1,35 @@
+-- Baseline definition of the leads table, captured from the live database
+-- so it's no longer only defined by hand in the Supabase dashboard.
+
+create table if not exists leads (
+  id uuid primary key default gen_random_uuid(),
+  name text,
+  phone text,
+  email text,
+  property text,
+  property_type text,
+  preferred_area text,
+  bedrooms bigint,
+  bathrooms bigint,
+  budget text,
+  timeline text,
+  financing text,
+  motivation text,
+  status text default 'new',
+  agent text,
+  lead_source text,
+  lead_score integer,
+  lead_temperature text,
+  temperature text,
+  conversion_probability text,
+  follow_up_urgency text,
+  next_action text,
+  best_contact_method text,
+  ai_summary text,
+  reasoning text,
+  risks text,
+  score_reason text,
+  follow_up_message text,
+  notes text,
+  created_at timestamp default now()
+);
